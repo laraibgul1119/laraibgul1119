@@ -91,6 +91,7 @@
 I'm always interested in learning, building, and collaborating on meaningful projects.
 
 <p align="center">
+  <div><a href="https://cloud.layer5.io/user/7e9f9c09-4aea-4c86-a21f-a76aecf997b3?tab=badges&badge=first-design" alt="First Design" ><img width="175px" height="252px" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="First Design" /></a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup><a href="https://badges.layer5.io">Get your own badge</a></sup></div>
   <a href="mailto:laraibgul1119@gmail.com">📧 Email me</a> •
   <a href="https://www.linkedin.com/in/laraib-gulzar/">💼 Connect on LinkedIn</a> •
   <a href="https://laraibgulzar.framer.website/">🌐 Visit my portfolio</a>
